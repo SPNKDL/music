@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://spnkdl.qd.je"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
+  <a href="https://spnkdl.online"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
 </p>
 
 <h1 align="center">SPNKDL Music - Free Music Streaming Coming Soon</h1>
@@ -23,7 +23,7 @@
 
 ## Status
 
-**In development - coming soon at `spnkdl.qd.je/music`.**
+**In development - coming soon at `spnkdl.online/music`.**
 
 ## Brand
 
@@ -50,5 +50,5 @@ The SPNKDL Music logo uses the SPNKDL five-bar mark and wordmark from the SPNKDL
 SVG versions: [black](assets/spnkdl-mark-black.svg) · [white](assets/spnkdl-mark-white.svg) · [orange](assets/spnkdl-mark-orange.svg)
 
 <p align="center">
-  <a href="https://spnkdl.qd.je">spnkdl.qd.je</a>
+  <a href="https://spnkdl.online">spnkdl.online</a>
 </p>
